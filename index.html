@@ -139,26 +139,6 @@
     ul.plain { padding-left: 1.3rem; margin: 0.5rem 0 1.5rem; }
     ul.plain li { margin-bottom: 0.35rem; }
 
-    .feature {
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-left: 4px solid var(--accent);
-      border-radius: 10px;
-      padding: 1.6rem 1.7rem;
-      margin: 1.5rem 0;
-    }
-    .feature h3 {
-      font-family: var(--serif);
-      font-weight: 600;
-      font-size: 1.4rem;
-      line-height: 1.3;
-      margin-bottom: 0.8rem;
-    }
-    .feature .cite { font-weight: 500; margin-bottom: 1rem; }
-    .feature .desc { color: var(--muted); }
-    .feature ul { padding-left: 1.3rem; margin: 0.5rem 0 1.2rem; }
-    .feature li { margin-bottom: 0.3rem; }
-
     ul.connect { list-style: none; }
     ul.connect li {
       display: flex;
@@ -207,13 +187,13 @@
       <section>
         <h2>About</h2>
         <p>
-          Physics researcher focused on computational methods. Area Of Research: Physics-Informed Statistical Machine Learning For Nonlinear Processes &amp; Complex Systems, Geophysics and Planetary Physics.
+          Physicist focused on computational methods. Area Of Research: Physics-Informed Statistical Machine Learning For Nonlinear Processes.
         </p>
         <p>
-          Interests include physics simulations, numerical methods, inverse problems, fault mechanics, and complex systems.
+          Interests include physics simulations, numerical methods, inverse problems, signal processing.
         </p>
         <p>
-          Teaching: Data Assimilation, MCMC, Gaussian Processes (GPs) for Nonlinear Processes. 
+          Teaching: Data Assimilation, MCMC and HMC methods, Gaussian Processes (GPs) for Nonlinear Processes. 
         </p>
       </section>
 
@@ -226,34 +206,12 @@
           <li>Computational Physics With Python (On GitHub)</li>
         </ul>
 
-        <article class="feature">
-          <h3>Bayesian Parameter Estimation for Temperature-Dependent Young's Modulus in Aluminum</h3>
-          <p class="cite">
-            Building on: Rahemi, R., &amp; Li, D. (2015). Variation in electron work function with temperature and its effect on the Young’s modulus of metals. <em>Scripta Materialia</em>, 99, 41–44.
-            <br><a href="https://doi.org/10.1016/j.scriptamat.2014.11.022">DOI</a> |
-            <a href="https://arxiv.org/abs/1503.08250">arXiv</a>
-          </p>
-          <p class="desc">
-            This Jupyter notebook implements MCMC-based Bayesian inference to quantify uncertainty in model parameters for the temperature dependence of Young's modulus in aluminum (FCC structure). It extends the 2015 theoretical framework — where temperature reduces the electron work function φ(T) = φ₀ − γ (k_B T)² / φ₀, leading to softening of elastic stiffness (E ∝ φ⁶) — by fitting to experimental data with full posterior distributions, credible intervals, and diagnostics.
-          </p>
-          <p><strong>Key features:</strong></p>
-          <ul>
-            <li>Markov Chain Monte Carlo sampling for parameter estimation and uncertainty propagation</li>
-            <li>Application to aluminum: modeling thermal effects on interatomic bonding via work function</li>
-            <li>Visualizations: posterior distributions, trace plots, pair plots, model fits vs. data</li>
-            <li>Improves predictive capability for materials behavior at elevated temperatures</li>
-          </ul>
-          <a href="https://github.com/quantizedreza/"
-             target="_blank" rel="noopener noreferrer">View / Run the Notebook →</a>
-        </article>
-
         <p>More physics-based simulations on GitHub.</p>
       </section>
 
       <section>
         <h2>Contact / Connect</h2>
         <ul class="connect">
-          <li><span aria-hidden="true">📧</span><span>Best reached via GitHub issues or academic email (see publications)</span></li>
           <li><span aria-hidden="true">🐙</span><span><a href="https://github.com/quantizedreza">github.com/quantizedreza</a></span></li>
           <li><span aria-hidden="true">🌐</span><span>Condensed Matter and Complex Systems: <a href="https://sites.psu.edu/reza">sites.psu.edu/reza</a></span></li>
           <li><span aria-hidden="true">🌐</span><span>Research Papers: <a href="https://scholar.google.com/citations?user=8WjdW7IAAAAJ&amp;hl">Google Scholar</a></span></li>
