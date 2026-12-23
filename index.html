@@ -139,6 +139,24 @@
     ul.plain { padding-left: 1.3rem; margin: 0.5rem 0 1.5rem; }
     ul.plain li { margin-bottom: 0.35rem; }
 
+    /* MCMC / HMC highlight */
+    .sampling {
+      background: var(--surface);
+      border: 2px solid var(--accent);
+      border-radius: 14px;
+      padding: 1.75rem;
+    }
+    .sampling h2 { font-size: 2.6rem; color: var(--accent); }
+    .sampling figure { margin-top: 1.25rem; }
+    .sampling img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #fff;
+      border-radius: 8px;
+    }
+    .sampling figcaption { margin-top: 0.75rem; color: var(--muted); font-size: 0.92rem; }
+
     ul.connect { list-style: none; }
     ul.connect li {
       display: flex;
@@ -160,6 +178,8 @@
       .page { grid-template-columns: 1fr; gap: 2.5rem; padding-top: 3rem; }
       aside { position: static; }
       h1 { font-size: 2.3rem; }
+      .sampling { padding: 1.25rem; }
+      .sampling h2 { font-size: 2.1rem; }
     }
   </style>
 </head>
@@ -193,8 +213,19 @@
           Interests include physics simulations, numerical methods, inverse problems, signal processing.
         </p>
         <p>
-          Teaching: Data Assimilation, MCMC and HMC methods, Gaussian Processes (GPs) for Nonlinear Processes. 
+          Teaching: Data Assimilation, <a href="#sampling"><strong>MCMC and HMC methods</strong></a>, Gaussian Processes (GPs) for Nonlinear Processes.
         </p>
+      </section>
+
+      <section class="sampling" id="sampling">
+        <h2>MCMC &amp; HMC</h2>
+        <p>
+          <strong>Markov chain Monte Carlo (MCMC)</strong> draws samples from probability distributions that are hard to sample directly. It is a powerful technique, however, <strong>Hamiltonian Monte Carlo (HMC)</strong> is used for more complex target distributions where MCMC alone fails to grasp. It is based on Hamiltonian Dynamics of Classical Mechanics.
+        </p>
+        <figure>
+          <img src="sim.gif" alt="Animated simulation comparing HMC and MCMC sampling">
+          <figcaption>Simulation: HMC vs MCMC.</figcaption>
+        </figure>
       </section>
 
       <section>
